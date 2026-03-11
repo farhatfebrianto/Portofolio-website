@@ -1,4 +1,4 @@
-# 🗂 Alex Rivera — Data Engineer & Analyst Portfolio
+# Farhat Febrianto — Data Engineer & Analyst Portfolio
 
 A modern, responsive personal portfolio website built with pure HTML, CSS, and JavaScript.
 
